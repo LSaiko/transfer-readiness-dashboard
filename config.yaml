@@ -1,0 +1,198 @@
+# Manufacturing Transfer Readiness Dashboard — Runtime Configuration
+# Cork, Ireland → Mahwah, NJ | 77 SKUs | Instruments / Packaging / Medcore
+# Edit this file to update statuses, weights, actions, and milestones.
+
+status_weight:
+  Approved:    1.0
+  In Review:   0.7
+  In Progress: 0.4
+  Not Started: 0.0
+  Blocked:     0.0
+
+domain_weights:
+  Validation:    0.30
+  Documentation: 0.25
+  Gage:          0.15
+  Supplier:      0.10
+  Training:      0.10
+  Regulatory:    0.10
+
+domain_key_map:
+  "DMR Documentation":        Documentation
+  "Validation IQ-OQ-PQ":     Validation
+  "Gage & Fixture Enrollment": Gage
+  "Supplier Qualification":   Supplier
+  "Operator Training":        Training
+  "Regulatory & Quality":     Regulatory
+
+domains:
+  "DMR Documentation":
+    - {deliverable: "Device drawings (all revisions)",   status: Approved}
+    - {deliverable: "Process SOPs clean/pack/label",     status: "In Review"}
+    - {deliverable: "Work instructions operator level",  status: "In Progress"}
+    - {deliverable: "Control plan receiving site",       status: "In Progress"}
+    - {deliverable: "SAP router creation",               status: "In Progress"}
+    - {deliverable: "BOM manufacturing",                 status: Approved}
+    - {deliverable: "Packaging labeling specs",          status: "In Review"}
+    - {deliverable: "UDI GUDID update",                  status: "Not Started"}
+    - {deliverable: "Approved supplier list update",     status: "In Progress"}
+    - {deliverable: "IFU review US market",              status: "Not Started"}
+
+  "Validation IQ-OQ-PQ":
+    - {deliverable: "IQ cleaning equipment",             status: Approved}
+    - {deliverable: "IQ packaging line",                 status: Approved}
+    - {deliverable: "IQ labeling system",                status: "In Progress"}
+    - {deliverable: "OQ cleaning process",               status: "In Review"}
+    - {deliverable: "OQ packaging process",              status: "In Progress"}
+    - {deliverable: "OQ label application",              status: "Not Started"}
+    - {deliverable: "PQ cleaning 3 runs",                status: "Not Started"}
+    - {deliverable: "PQ packaging 3 runs",               status: "Not Started"}
+    - {deliverable: "PQ label 3 runs",                   status: "Not Started"}
+    - {deliverable: "Process validation report",         status: "Not Started"}
+
+  "Gage & Fixture Enrollment":
+    - {deliverable: "CMM femoral stem OD",               status: Approved}
+    - {deliverable: "CMM acetabular shell ID",           status: Approved}
+    - {deliverable: "Caliper set general dimensional",   status: Approved}
+    - {deliverable: "Torque wrench packaging seal",      status: "In Review"}
+    - {deliverable: "Profilometer bearing surfaces",     status: "In Progress"}
+    - {deliverable: "Force gauge label pull test",       status: "Not Started"}
+    - {deliverable: "Cleanroom particle counter",        status: "In Progress"}
+    - {deliverable: "Temperature logger cold storage",   status: Approved}
+
+  "Supplier Qualification":
+    - {deliverable: "Packaging material supplier",       status: Approved}
+    - {deliverable: "Label stock supplier",              status: Approved}
+    - {deliverable: "Sterilization service provider",    status: "In Review"}
+    - {deliverable: "Contract cleaning vendor",          status: "In Progress"}
+    - {deliverable: "Calibration service metrology",     status: Approved}
+    - {deliverable: "Shipping container supplier",       status: "Not Started"}
+
+  "Operator Training":
+    - {deliverable: "GMP fundamentals all operators",    status: Approved}
+    - {deliverable: "Cleanroom gowning procedure",       status: Approved}
+    - {deliverable: "Cleaning SOP sign-off",             status: "In Progress"}
+    - {deliverable: "Packaging SOP sign-off",            status: "In Progress"}
+    - {deliverable: "Label application SOP sign-off",    status: "Not Started"}
+    - {deliverable: "In-process inspection procedure",   status: "Not Started"}
+    - {deliverable: "Non-conformance reporting",         status: "In Review"}
+    - {deliverable: "SAP transaction training",          status: "Not Started"}
+
+  "Regulatory & Quality":
+    - {deliverable: "DHF design transfer record",        status: "In Progress"}
+    - {deliverable: "pFMEA receiving site",              status: "In Progress"}
+    - {deliverable: "ECO package all DMR changes",       status: "In Review"}
+    - {deliverable: "FDA establishment listing update",  status: "Not Started"}
+    - {deliverable: "Internal audit receiving site",     status: "Not Started"}
+    - {deliverable: "PMA supplement evaluation",         status: "In Review"}
+    - {deliverable: "510k impact assessment",            status: Approved}
+
+open_actions:
+  - {action: "Complete IQ labeling system protocol",    owner: "C. Yang",     due: "2026-05-23", status: "In Progress"}
+  - {action: "Finalize OQ cleaning process report",     owner: "T. Eatman",   due: "2026-05-30", status: "In Progress"}
+  - {action: "Submit FDA establishment listing update", owner: "Reg Affairs", due: "2026-06-06", status: "Not Started"}
+  - {action: "Qualify sterilization service provider",  owner: "Supplier QE", due: "2026-06-13", status: "In Review"}
+  - {action: "Execute PQ packaging 3 runs",             owner: "Mfg Engr",    due: "2026-06-20", status: "Not Started"}
+  - {action: "Complete SAP transaction training",       owner: "T. Eatman",   due: "2026-06-13", status: "Not Started"}
+  - {action: "Update UDI GUDID system record",          owner: "Reg Affairs", due: "2026-06-06", status: "Not Started"}
+  - {action: "Finalize force gauge pull test enrollment", owner: "C. Yang",   due: "2026-05-30", status: "In Progress"}
+
+milestones:
+  - name: Phase 1 — DMR Baseline Complete
+    domain: Documentation
+    owner: C. Yang
+    planned_start: "2026-04-01"
+    planned_end:   "2026-05-15"
+    actual_start:  "2026-04-01"
+    actual_end:    "2026-05-10"
+    status: Approved
+
+  - name: IQ Equipment Qualification
+    domain: Validation
+    owner: C. Yang
+    planned_start: "2026-04-15"
+    planned_end:   "2026-05-23"
+    actual_start:  "2026-04-20"
+    actual_end:    null
+    status: "In Progress"
+
+  - name: Supplier Qualification Complete
+    domain: Supplier
+    owner: Supplier QE
+    planned_start: "2026-04-01"
+    planned_end:   "2026-06-13"
+    actual_start:  "2026-04-05"
+    actual_end:    null
+    status: "In Progress"
+
+  - name: Operator Training Wave 1
+    domain: Training
+    owner: T. Eatman
+    planned_start: "2026-05-01"
+    planned_end:   "2026-06-13"
+    actual_start:  "2026-05-05"
+    actual_end:    null
+    status: "In Progress"
+
+  - name: Regulatory Submissions
+    domain: Regulatory
+    owner: Reg Affairs
+    planned_start: "2026-05-01"
+    planned_end:   "2026-06-06"
+    actual_start:  null
+    actual_end:    null
+    status: "Not Started"
+
+  - name: OQ Process Qualification
+    domain: Validation
+    owner: T. Eatman
+    planned_start: "2026-05-15"
+    planned_end:   "2026-06-30"
+    actual_start:  null
+    actual_end:    null
+    status: "Not Started"
+
+  - name: Gage Enrollment Complete
+    domain: Gage
+    owner: C. Yang
+    planned_start: "2026-04-01"
+    planned_end:   "2026-05-30"
+    actual_start:  "2026-04-01"
+    actual_end:    null
+    status: "In Progress"
+
+  - name: PQ Validation Runs (3x)
+    domain: Validation
+    owner: Mfg Engr
+    planned_start: "2026-06-15"
+    planned_end:   "2026-07-31"
+    actual_start:  null
+    actual_end:    null
+    status: "Not Started"
+
+  - name: Internal Audit — Receiving Site
+    domain: Regulatory
+    owner: QA Manager
+    planned_start: "2026-07-01"
+    planned_end:   "2026-07-31"
+    actual_start:  null
+    actual_end:    null
+    status: "Not Started"
+
+  - name: Transfer Readiness Review Gate
+    domain: All
+    owner: Program Manager
+    planned_start: "2026-08-01"
+    planned_end:   "2026-08-15"
+    actual_start:  null
+    actual_end:    null
+    status: "Not Started"
+
+  - name: First Production Build — Mahwah
+    domain: All
+    owner: Site Director
+    planned_start: "2026-09-01"
+    planned_end:   "2026-09-15"
+    actual_start:  null
+    actual_end:    null
+    status: "Not Started"

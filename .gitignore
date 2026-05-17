@@ -1,0 +1,17 @@
+# Generated outputs
+transfer_dashboard.xlsx
+transfer_dashboard.pdf
+change_log.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db

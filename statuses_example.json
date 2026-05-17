@@ -1,0 +1,17 @@
+{
+  "_comment": "Pass this file via: python transfer_dashboard.py --statuses statuses_example.json",
+  "_format": "{ 'Sheet Name': { 'Deliverable text': 'New Status' } }",
+  "_valid_statuses": ["Approved", "In Review", "In Progress", "Not Started", "Blocked"],
+
+  "Validation IQ-OQ-PQ": {
+    "IQ labeling system":  "Approved",
+    "OQ label application": "In Progress"
+  },
+  "DMR Documentation": {
+    "UDI GUDID update":  "In Progress",
+    "IFU review US market": "In Review"
+  },
+  "Regulatory & Quality": {
+    "FDA establishment listing update": "In Progress"
+  }
+}
