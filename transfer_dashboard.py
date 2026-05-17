@@ -1,6 +1,6 @@
 """
 Manufacturing Transfer Readiness Dashboard
-Cork, Ireland → Mahwah, NJ | 77 SKUs | Instruments / Packaging / Medcore
+Sending Site → Receiving Site | 77 SKUs | Instruments / Packaging / Medcore
 
 Generates a GMP-formatted Excel workbook + one-page PDF summary for tracking
 medical device product transfer readiness across 6 weighted quality domains.
@@ -408,7 +408,7 @@ def build_executive_summary(wb: Workbook, domain_pcts: dict, cfg: dict):
 
     title_block(ws,
                 "Manufacturing Transfer Readiness Dashboard",
-                "Cork, Ireland → Mahwah, NJ  |  77 SKUs  |  Instruments / Packaging / Medcore",
+                "Sending Site → Receiving Site  |  77 SKUs  |  Instruments / Packaging / Medcore",
                 merge_cols=8)
 
     domain_weights = cfg["domain_weights"]
@@ -643,7 +643,7 @@ def build_gantt_sheet(wb: Workbook, milestones: list):
     total_cols = FIXED + len(weeks)
 
     title_block(ws, "Project Timeline — Gantt Chart",
-                "Planned (blue) vs Actual (green) Milestones  |  Cork → Mahwah Transfer",
+                "Planned (blue) vs Actual (green) Milestones  |  Sending Site → Receiving Site Transfer",
                 merge_cols=min(total_cols, 26))
 
     # Fixed column headers (row 5)
@@ -798,7 +798,7 @@ def export_pdf(domain_pcts: dict, overall: float, label: str,
                                alignment=TA_CENTER)
     story.append(Paragraph("Manufacturing Transfer Readiness Dashboard", title_style))
     story.append(Paragraph(
-        "Cork, Ireland → Mahwah, NJ  |  77 SKUs  |  Instruments / Packaging / Medcore",
+        "Sending Site → Receiving Site  |  77 SKUs  |  Instruments / Packaging / Medcore",
         sub_style,
     ))
 
@@ -904,7 +904,7 @@ def export_pdf(domain_pcts: dict, overall: float, label: str,
                                   fontSize=7, textColor=rl_colors.grey,
                                   alignment=TA_CENTER, spaceBefore=8)
     story.append(Paragraph(
-        "GMP-Formatted Manufacturing Transfer Dashboard  |  Cork → Mahwah  |  "
+        "GMP-Formatted Manufacturing Transfer Dashboard  |  Sending Site → Receiving Site  |"
         "Confidential — For Internal Use Only",
         footer_style,
     ))

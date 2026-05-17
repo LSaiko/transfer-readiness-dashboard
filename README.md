@@ -1,13 +1,13 @@
 # Manufacturing Transfer Readiness Dashboard
 
 > **Portfolio Project — Manufacturing Transfer Project Engineer**
-> Cork, Ireland → Mahwah, NJ | 77 SKUs | Instruments / Packaging / Medcore
+> Sending Site → Receiving Site | 77 SKUs | Instruments / Packaging / Medcore
 
 ---
 
 ## About
 
-This project was developed as part of a manufacturing transfer readiness initiative supporting a medical device product line transfer involving 77 SKUs across three product categories (Instruments, Packaging, and Medcore) from Cork, Ireland to Mahwah, NJ.
+This project was developed as part of a manufacturing transfer readiness initiative supporting a medical device product line transfer involving 77 SKUs across three product categories (Instruments, Packaging, and Medcore) from a sending site to a receiving site.
 
 The dashboard tracks transfer readiness across **6 weighted quality domains** and generates a professional, GMP-formatted Excel workbook with embedded bar charts, a one-page PDF summary, and an interactive Streamlit web UI — all driven by a single YAML configuration file.
 
@@ -221,8 +221,8 @@ Use this prompt with **Claude Code** (`claude` CLI) to extend, refactor, or depl
 
 ```
 You are a senior Python developer working on a GMP-compliant manufacturing transfer 
-readiness dashboard for a medical device product transfer (77 SKUs, Cork Ireland to 
-Mahwah NJ). The project is in transfer_dashboard.py and uses openpyxl to generate 
+readiness dashboard for a medical device product transfer (77 SKUs,
+sending site to receiving site). The project is in transfer_dashboard.py and uses openpyxl to generate 
 a professional Excel workbook.
 
 Current structure:

@@ -1,5 +1,5 @@
 # Manufacturing Transfer Readiness Dashboard — Runtime Configuration
-# Cork, Ireland → Mahwah, NJ | 77 SKUs | Instruments / Packaging / Medcore
+# Sending Site → Receiving Site | 77 SKUs | Instruments / Packaging / Medcore
 # Edit this file to update statuses, weights, actions, and milestones.
 
 status_weight:
@@ -188,7 +188,7 @@ milestones:
     actual_end:    null
     status: "Not Started"
 
-  - name: First Production Build — Mahwah
+  - name: First Production Build — Receiving Site
     domain: All
     owner: Site Director
     planned_start: "2026-09-01"

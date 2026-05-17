@@ -1,6 +1,6 @@
 """
 Manufacturing Transfer Readiness Dashboard — Streamlit Web UI
-Cork, Ireland → Mahwah, NJ | 77 SKUs
+Sending Site → Receiving Site | 77 SKUs
 
 Launch:
     streamlit run app.py
@@ -88,7 +88,7 @@ with st.sidebar:
     st.markdown(f"""
     <div style='background:{BRAND_DARK};padding:14px 10px;border-radius:6px;margin-bottom:12px;'>
         <span style='color:white;font-size:15px;font-weight:700;'>🏭 Transfer Dashboard</span><br>
-        <span style='color:#D6E4F0;font-size:11px;'>Cork → Mahwah | 77 SKUs</span>
+        <span style='color:#D6E4F0;font-size:11px;'>Sending Site → Receiving Site | 77 SKUs</span>
     </div>
     """, unsafe_allow_html=True)
 
@@ -140,7 +140,7 @@ st.markdown(f"""
         Manufacturing Transfer Readiness Dashboard
     </h2>
     <p style='color:#D6E4F0;margin:4px 0 0;font-size:13px;'>
-        Cork, Ireland → Mahwah, NJ &nbsp;|&nbsp; 77 SKUs &nbsp;|&nbsp;
+        Sending Site → Receiving Site &nbsp;|&nbsp; 77 SKUs &nbsp;|&nbsp;
         Instruments / Packaging / Medcore &nbsp;|&nbsp;
         Generated: {datetime.now().strftime("%b %d, %Y  %H:%M")}
     </p>
@@ -494,7 +494,7 @@ st.markdown("---")
 st.markdown(
     f"<p style='text-align:center;font-size:11px;color:#999;'>"
     f"GMP Manufacturing Transfer Dashboard &nbsp;|&nbsp; "
-    f"Cork → Mahwah &nbsp;|&nbsp; "
+    f"Sending Site → Receiving Site &nbsp;|&nbsp;"
     f"Built with Python · openpyxl · reportlab · Streamlit &nbsp;|&nbsp; "
     f"<a href='https://github.com/LSaiko/transfer-readiness-dashboard' "
     f"style='color:{BRAND_MID};'>GitHub</a>"
