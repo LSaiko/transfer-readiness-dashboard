@@ -13,7 +13,7 @@ Usage:
     python transfer_dashboard.py --no-pdf
 
 Author: LSaiko
-Portfolio: Stryker Manufacturing Transfer Project Engineer
+Portfolio: Manufacturing Transfer Project Engineer
 """
 
 import argparse

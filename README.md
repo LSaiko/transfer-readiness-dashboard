@@ -1,6 +1,6 @@
 # Manufacturing Transfer Readiness Dashboard
 
-> **Portfolio Project — Stryker Manufacturing Transfer Project Engineer**
+> **Portfolio Project — Manufacturing Transfer Project Engineer**
 > Cork, Ireland → Mahwah, NJ | 77 SKUs | Instruments / Packaging / Medcore
 
 ---
