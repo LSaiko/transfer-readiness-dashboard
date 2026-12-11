@@ -1,5 +1,9 @@
 # Manufacturing Transfer Readiness Dashboard
 
+[![CI](https://github.com/LSaiko/transfer-readiness-dashboard/actions/workflows/ci.yml/badge.svg)](https://github.com/LSaiko/transfer-readiness-dashboard/actions/workflows/ci.yml)
+[![Python 3.11](https://img.shields.io/badge/python-3.11-22d3ee)](.github/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 > **Portfolio Project — Manufacturing Transfer Project Engineer**
 > Sending Site → Receiving Site | 77 SKUs | Instruments / Packaging / Medcore
 
